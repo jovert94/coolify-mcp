@@ -1,0 +1,21 @@
+{
+  "name": "coolify-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for Coolify - manage deployments via Claude Code",
+  "main": "index.js",
+  "bin": {
+    "coolify-mcp": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mcp", "coolify", "deployment", "claude"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2"
+  }
+}
